@@ -9,6 +9,7 @@ A GIS- and Machine Learning-based land valuation web application for **Döşemea
   - Yassine El Hamydy — `2210205585`
 - **Projected CRS:** WGS 84 / UTM Zone 36N (`EPSG:32636`)
 - **Dataset:** 300 sanitized land parcels (`regression_dataset_public.csv`) with 10 Google Earth Engine remote sensing bands and 8 OpenStreetMap proximity layers
+- **Website:** `https://dosemealti-land-valuation.streamlit.app/`
 
 ---
 
