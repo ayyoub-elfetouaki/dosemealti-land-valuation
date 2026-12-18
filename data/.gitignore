@@ -1,9 +1,0 @@
-.venv/
-venv/
-__pycache__/
-*.pyc
-.DS_Store
-.env
-BSM419_*.csv
-regression_dataset.csv
-value_points.csv
