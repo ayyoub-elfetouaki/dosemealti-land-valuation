@@ -459,17 +459,17 @@ def make_base_map(center: list, zoom: int, basemap_mode: str, boundary_geojson: 
         m.get_root().html.add_child(
             folium.Element("<style>.leaflet-container { background: #eef2f5 !important; }</style>")
         )
-    elif basemap_mode == "OpenStreetMap":
-        m = folium.Map(location=center, zoom_start=zoom, tiles="OpenStreetMap", control_scale=True)
+    elif basemap_mode == "Esri Light Gray (Çevrimiçi)":
+        m = folium.Map(location=center, zoom_start=zoom, tiles="Esri.WorldGrayCanvas", control_scale=True)
     else:
-        m = folium.Map(location=center, zoom_start=zoom, tiles="CartoDB positron", control_scale=True)
+        m = folium.Map(location=center, zoom_start=zoom, tiles="OpenStreetMap", control_scale=True)
 
     folium.GeoJson(
         boundary_geojson,
         name="Çalışma Alanı Sınırı (Döşemealtı)",
         style_function=lambda _: {"fillColor": "#dfe6ec", "fillOpacity": 0.12, "color": "#1f2937", "weight": 2},
     ).add_to(m)
-    return m
+    return m 
 
 
 def df_to_geojson_str(df_in: pd.DataFrame) -> str:
@@ -562,7 +562,7 @@ with st.sidebar:
     basemap_mode = st.selectbox(
         "Altlık Harita (Basemap)",
         [
-            "CartoDB Positron (Çevrimiçi)",
+            "Esri Light Gray (Çevrimiçi)",
             "OpenStreetMap",
             "Çevrimdışı (Harici Altlık Yok)",
         ],
