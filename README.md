@@ -10,7 +10,7 @@ A GIS- and Machine Learning-based land valuation web application for **Döşemea
 - **Projected CRS:** WGS 84 / UTM Zone 36N (`EPSG:32636`)
 - **Dataset:** 300 sanitized land parcels (`regression_dataset_public.csv`) with 10 Google Earth Engine remote sensing bands and 8 OpenStreetMap proximity layers
 - **Website:** `https://dosemealti-land-valuation.streamlit.app/`
-- **Zendo:** [![DOI](https://zenodo.org/badge/github/1502105863.svg)](https://doi.org/10.5281/zenodo.25402052)
+- **Zenodo:** [![DOI](https://zenodo.org/badge/github/1502105863.svg)](https://doi.org/10.5281/zenodo.25402052)
 ---
 
 ## 1. System Architecture
