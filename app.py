@@ -1,7 +1,7 @@
 """
 BSM419 / CME434 Coğrafi Bilgi Sistemleri — Karabük Üniversitesi
 Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi (Döşemealtı, Antalya)
-Grup Üyeleri: Ayyoub Elfetouaki (2210205553), Yassine El Hamydy (2210205585)
+Grup Üyeleri: Ayyoub Elfetouaki (2210205553), Yassine El Hamydy (2110205585)
 Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab
 
 Self-contained offline backend: zero runtime API calls (no GEE / Google Maps API).
