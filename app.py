@@ -38,7 +38,7 @@ st.set_page_config(
 
 PROJECT_TITLE = "Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi — Döşemealtı, Antalya"
 COURSE_INFO = "BSM419 / CME434 Coğrafi Bilgi Sistemleri | Bilgisayar Mühendisliği Bölümü, Karabük Üniversitesi"
-STUDENTS_TEXT = "Ayyoub Elfetouaki (2210205553)  •  Yassine El Hamydy (2210205585)"
+STUDENTS_TEXT = "Ayyoub Elfetouaki (2210205553)  •  Yassine El Hamydy (2110205585)"
 ADVISOR_TEXT = "Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab"
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
@@ -1365,7 +1365,7 @@ else:
             {
                 "Proje": PROJECT_TITLE,
                 "Danisman": ADVISOR_TEXT,
-                "Ogrenciler": ["Ayyoub Elfetouaki (2210205553)", "Yassine El Hamydy (2210205585)"],
+                "Ogrenciler": ["Ayyoub Elfetouaki (2210205553)", "Yassine El Hamydy (2110205585)"],
                 "Aktif_Model": st.session_state.model_name,
                 "Model_Surumu": st.session_state.model_version,
                 "Guncelleme_Tarihi": st.session_state.model_date,
